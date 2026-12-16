@@ -2,11 +2,23 @@
 
 ### Designing Intelligent Systems where software, algorithms, and hardware work as one.
 
-I'm a Software Engineer with a background in modern C++, embedded systems, and distributed software.
+I'm a Software Engineer with **12 years of experience** in systems and embedded programming (modern C++, embedded systems, distributed software). Today I apply that same engineering discipline to Python automation, bots and data pipelines.
 
 I'm currently expanding my expertise in Python, AI, and Robotics with the long-term goal of designing intelligent systems that are reliable, efficient, and deployable in real-world environments.
 
 This GitHub documents that journey—from strengthening core fundamentals to building practical projects. Here you'll find experiments, implementations, and engineering explorations across software engineering, AI, robotics, and intelligent systems.
+
+## Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [seatwatch](https://github.com/Mrrabie1991/seatwatch) | Watches booking sites and reserves a seat the moment one frees up, then sends a Telegram alert with the payment link | Python asyncio, httpx, Playwright, FastAPI, Docker |
+| [signal-trading-bot](https://github.com/Mrrabie1991/signal-trading-bot) | Turns TradingView alerts or built-in strategies into risk-managed crypto orders on 100+ exchanges, with a backtester | Python, ccxt, pandas, Telegram, Docker |
+| [tse-scanner-bot](https://github.com/Mrrabie1991/tse-scanner-bot) | Telegram bot that scans Tehran Stock Exchange symbols with technical and money-flow filters and draws charts | python-telegram-bot, pandas, matplotlib, SQLite |
+| [flowbridge](https://github.com/Mrrabie1991/flowbridge) | YAML-driven data pipeline: CSV, Excel, REST, SQL and Google Sheets in and out, with validation and HTML reports | Python, SQLAlchemy, Jinja2, Docker |
+| [botkit](https://github.com/Mrrabie1991/botkit) | Shared toolkit and project generator for production Python bots, with Persian text and Jalali calendar support | Python, httpx, mypy strict |
+
+Every project ships with tests, CI, Docker and both English and Persian documentation.
 
 ## Current Focus
 
